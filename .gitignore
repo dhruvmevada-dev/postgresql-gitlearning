@@ -1,0 +1,50 @@
+# PostgreSQL dumps and backups
+*.sql.gz
+*.dump
+*.backup
+*.bak
+
+# Local database and tool configuration
+.pgpass
+.psql_history
+pg_service.conf
+postgresql.conf
+postmaster.pid
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+temp/
+
+# Python tooling, if used for supporting scripts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node tooling, if used for supporting scripts
+node_modules/
+
+# Coverage and build output
+.coverage
+htmlcov/
+dist/
+build/
